@@ -29,9 +29,9 @@
 
 ### Agent Skills (.agents/, .claude/)
 
-- `.agents/skills/`: Shared agent skills for design, workflow, and Convex checks. Except for `convex-improve-convex-plugin`, the official Convex skills are no longer committed; `npx convex ai-files install` adds them locally
+- `.agents/skills/`: Shared agent skills for design, workflow, and Convex checks. The official Convex skills are no longer committed; `npx convex ai-files install` adds them locally
 - `.agents/skills/convex-write-conflicts/SKILL.md`: How to diagnose and permanently fix Convex OCC "Retried due to write conflicts" errors (staleness-threshold gate for heartbeat/last-active writes, indexed reads, client jitter); references the `judges.updateActivity` fix as the canonical example
-- `.claude/skills/`: The `sec-check` and `convex-improve-convex-plugin` skills for Claude
+- `.claude/skills/`: The `sec-check` skill for Claude
 
 ### Product Requirements Documents (prds/)
 
